@@ -27,4 +27,4 @@ The _collection_ class has to implement the `__iter__` dunder. The default const
 
 Once you have created an `Enumerable` instance, the LINQ methods will become available to you. The methods implemented at this point are:
 
-
+1. [Select](https://github.com/viralogic/py-enumerable/wiki/Select)
