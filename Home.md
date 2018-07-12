@@ -39,9 +39,6 @@ Once you have created an `Enumerable` instance, the LINQ methods will become ava
 10. join
 11. intersect
 12. except_
-
-**Executing functions**
-
 13. to_list
 14. count
 15. sum
