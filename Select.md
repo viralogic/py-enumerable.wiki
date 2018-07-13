@@ -15,10 +15,9 @@ An `Enumerable` object whose elements are the result of invoking the _func_ on e
 **Example**
 
 <pre><code>
-from py-linq import Enumerable
-d = Enumerable([
-{ 'name': 'Joe Smith', 'mark': 80},
-{ 'name': 'Joanne Smith', 'mark': 90}
-])
-even = d.select(lambda x: 
+from py_linq import Enumerable
+
+students = Enumerable([{ 'name': 'Joe Smith', 'mark': 80}, { 'name': 'Joanne Smith', 'mark': 90}])
+names = d.select(lambda x: x['name']) # results in ['Joe Smith', 'Joanne Smith']
+</code></pre>
 
