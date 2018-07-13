@@ -10,7 +10,7 @@ To get started using py-linq, you will need to install it from PyPI.
 
 To start querying and transforming your Python collection you will need to import `Enumerable`.
 
-`from py-linq import Enumerable`
+`from py_linq import Enumerable`
 
 ### Enumerable ###
 
