@@ -25,6 +25,8 @@ The _collection_ class has to implement the `__iter__` dunder. The default const
 
 ### LINQ methods ###
 
+The methods encapsulated by the `Enumerable` class can be either _executing_ functions or _non-executing_. Executing functions will iterate over the collection when it is called. Non-executing functions will not iterate over the collections. These functions will be executed **only** when the collection does get iterated over.
+
 Once you have created an `Enumerable` instance, the LINQ methods will become available to you. The methods implemented at this point are:
 
 1. [select](https://github.com/viralogic/py-enumerable/wiki/Select)
