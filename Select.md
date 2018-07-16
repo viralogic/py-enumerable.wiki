@@ -18,6 +18,6 @@ An `Enumerable` object whose elements are the result of invoking the _func_ on e
 from py_linq import Enumerable
 
 students = Enumerable([{ 'name': 'Joe Smith', 'mark': 80}, { 'name': 'Joanne Smith', 'mark': 90}])
-names = d.select(lambda x: x['name']) # results in ['Joe Smith', 'Joanne Smith']
+names = students.select(lambda x: x['name']) # results in ['Joe Smith', 'Joanne Smith']
 </code></pre>
 
