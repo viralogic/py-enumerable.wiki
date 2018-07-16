@@ -30,7 +30,7 @@ The methods encapsulated by the `Enumerable` class can be either _executing_ fun
 Once you have created an `Enumerable` instance, the LINQ methods will become available to you. The methods implemented at this point are:
 
 1. [select](https://github.com/viralogic/py-enumerable/wiki/Select)
-2. order_by
+2. [order_by](https://github.com/viralogic/py-enumerable/wiki/Order-By)
 3. order_by_descending
 4. skip
 5. take
