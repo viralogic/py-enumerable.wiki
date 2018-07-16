@@ -34,7 +34,7 @@ Once you have created an `Enumerable` instance, the LINQ methods will become ava
 3. [order_by_descending](https://github.com/viralogic/py-enumerable/wiki/Order-By-Descending)
 4. [skip](https://github.com/viralogic/py-enumerable/wiki/Skip)
 5. [take](https://github.com/viralogic/py-enumerable/wiki/Take)
-6. where
+6. [where](https://github.com/viralogic/py-enumerable/wiki/Where)
 7. select_many
 8. add
 9. concat
