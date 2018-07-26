@@ -1,25 +1,21 @@
 `concat(enumerable)`
 
-`add(element)`
-
-Adds an element to the `Enumerable` collection. This is not an executing function.
+Concatenates two `Enumerable` instances together.
 
 **Parameters**
 
-__element__ - The element to add to the `Enumerable` collection.
+__enumerable__ - A second `Enumerable` to add to an `Enumerable` collection.
 
 **Returns**
 
-An `Enumerable` instance with the added element.
+An `Enumerable` instance with the concatenated collections.
 
 **Note**
 
-Please note that this method uses the `concat` method to add the element to the `Enumerable`. The `concat` method tries to enforce some crude type checking to ensure that the same type of elements are added to the `Enumerable` that could lead to linear time performance for every element added to the collection **when** the collection is iterated over. For example,
+The `concat` method tries to enforce some crude type checking to ensure that the same type of elements are added to the `Enumerable` that could lead to linear time performance for every element added to the collection **when** the collection is iterated over. For example,
 
 <pre><code>
-
-var students = Enumerable([21234, 76543]).add(23456).add(7893)
-
+var students = Enumerable([21234, 76543]).concat(Enumerable([23456, 7893])
 </code></pre>
 
 would give O(2n) where n = 2 performance once `students` is iterated over.
@@ -32,11 +28,7 @@ I am currently rethinking this strategy because of the performance hit and becau
 from py_linq import Enumerable
 
 students = Enumerable([{ 'name': 'Joe Smith', 'marks': [80, 90, 75]}, { 'name': 'Joanne Smith', 'marks': [67, 89, 91]}])
-students.add({'name': 'John Deere', 'marks': [55, 56, 57]}) 
-# students is now:
-[
- { 'name': 'Joe Smith', 'marks': [80, 90, 75]},
- { 'name': 'Joanne Smith', 'marks': [67, 89, 91]},
- {'name': 'John Deere', 'marks': [55, 56, 57]}
-]
+marks = students.select_many(lambda x: x['marks])
+marks.concat(Enumerable([55, 56, 57])) # marks is [80, 90, 75, 67, 89, 91, 55, 56, 57]
+
 </code></pre>
