@@ -36,7 +36,7 @@ Once you have created an `Enumerable` instance, the LINQ methods will become ava
 5. [take](https://github.com/viralogic/py-enumerable/wiki/Take)
 6. [where](https://github.com/viralogic/py-enumerable/wiki/Where)
 7. [select_many](https://github.com/viralogic/py-enumerable/wiki/Select_Many)
-8. add
+8. [add](https://github.com/viralogic/py-enumerable/wiki/Add)
 9. concat
 10. join
 11. intersect
