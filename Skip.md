@@ -1,5 +1,3 @@
-# Skip #
-
 `skip(n)`
 
 The skip method skips the first _n_ elements in a collection and returns the remaining elements. This method is not an executing function.
