@@ -1,5 +1,3 @@
-# Order By #
-
 `order_by(key)`
 
 The order_by method order the collection in _ascending_ order using the _key_ lambda expression. This method is not an executing function.
