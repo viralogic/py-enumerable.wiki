@@ -12,7 +12,7 @@ An `Enumerable` instance with the added element.
 
 **Note**
 
-Please note that this method uses the `concat` method to add the element to the `Enumerable`. The `concat` method tries to enforce some crude type checking to ensure that the same type of elements are added to the `Enumerable` that could lead to linear time performance for every element added to the collection **when** the collection is iterated over. For example,
+Please note that this method uses the [concat](https://github.com/viralogic/py-enumerable/wiki/Concat) method to add the element to the `Enumerable`. The `concat` method tries to enforce some crude type checking to ensure that the same type of elements are added to the `Enumerable` that could lead to linear time performance for every element added to the collection **when** the collection is iterated over. For example,
 
 <pre><code>
 
