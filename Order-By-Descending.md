@@ -1,5 +1,3 @@
-# Order By Descending #
-
 `order_by_descending(key)`
 
 The order_by_descending method orders the collection in _descending_ order using the _key_ lambda expression. This method is not an executing function.
