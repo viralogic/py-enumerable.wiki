@@ -12,13 +12,13 @@ An `Enumerable` instance with the concatenated collections.
 
 **Note**
 
-The `concat` method tries to enforce some crude type checking to ensure that the same type of elements are added to the `Enumerable` that could lead to linear time performance for every element added to the collection **when** the collection is iterated over. For example,
+The `concat` method tries to enforce some crude type checking to ensure that the same type of elements are added to the `Enumerable` that could lead to linear time performance for every element added to the collection. For example,
 
 <pre><code>
 var students = Enumerable([21234, 76543]).concat(Enumerable([23456, 7893])
 </code></pre>
 
-would give O(2n) where n = 2 performance once `students` is iterated over.
+would give O(2n) where n = 2 performance once `concat` is called.
 
 I am currently rethinking this strategy because of the performance hit and because type checking is not a necessity in Python.
 
