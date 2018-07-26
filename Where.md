@@ -1,5 +1,3 @@
-# Where #
-
 `where(predicate)`
 
 The where method applies the _predicate_ lambda expression as a filter in the `Enumerable` collection. This method is not an executing function.
