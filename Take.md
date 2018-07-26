@@ -1,5 +1,3 @@
-# Take #
-
 `take(n)`
 
 The take method returns a specified number of contiguous elements from the start of a sequence. This method is not an executing function.
