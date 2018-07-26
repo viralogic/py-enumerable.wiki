@@ -1,5 +1,3 @@
-# Select #
-
 `select(func=lambda x: x)`
 
 The select method applies the _func_ lambda expression to each element in the `Enumerable` collection. This method is not an executing function.
