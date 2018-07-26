@@ -1,6 +1,6 @@
 `concat(enumerable)`
 
-Concatenates two `Enumerable` instances together.
+Concatenates two `Enumerable` instances together. This is not an executing function.
 
 **Parameters**
 
