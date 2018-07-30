@@ -19,12 +19,7 @@ An `Enumerable` that has elements transformed by __result_func__ that are obtain
 
 from py_linq import Enumerable
 
-students1 = Enumerable([
- {'name': 'John Smith', 'marks': [{ 'course' : 'Chemistry', 'mark': 90 }, {'course': 'Biology', 'mark': 85 }]}
-])
-students2 = Enumerable([
- {'name': 'Joanne Smith', 'marks': [{ 'course': 'Chemistry', 'mark': 65}, {'course': 'Computer Science', 'mark': 96 }]}
-])
-chem_students = students1.select_many(lambda x: x['marks']).join(students2.select_many(lambda x: x['marks']), lambda s1: s1['course'], lambda s2: s2['course'], lambda result: result) # [({ 'course' : 'Chemistry', 'mark': 90 }, { 'course': 'Chemistry', 'mark': 65})]
-
+marks1 = Enumerable([{ 'course' : 'Chemistry', 'mark': 90 }, {'course': 'Biology', 'mark': 85 }])
+marks2 = Enumerable([{ 'course': 'Chemistry', 'mark': 65}, {'course': 'Computer Science', 'mark': 96 }])
+chem_marks = marks1.join(marks2, lambda s1: s1['course'], lambda s2: s2['course'], lambda result: result) # [({ 'course' : 'Chemistry', 'mark': 90 }, { 'course': 'Chemistry', 'mark': 65})]
 </code></pre>
